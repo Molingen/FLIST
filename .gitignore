@@ -1,0 +1,12 @@
+build
+cmake-build-debug
+out
+
+.idea/
+*.swp
+*.o
+*.obj
+*.out
+*.a
+*.lib
+*.so
